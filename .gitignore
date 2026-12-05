@@ -1,0 +1,19 @@
+# Build artifacts & Qt Creator IDE cache
+build/
+.qtcreator/
+CMakeLists.txt.user*
+*.autosave
+
+# Compiled binaries & libraries
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+
+# Local runtime SQLite database
+database/
+*.db
+*.db-journal
+*.db-wal

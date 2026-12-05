@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180">
+  <defs>
+    <linearGradient id="gateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <!-- Background glow -->
+  <rect x="10" y="10" width="220" height="160" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <!-- Pedestal Barrier Post Left -->
+  <rect x="40" y="60" width="28" height="90" rx="8" fill="url(#gateGrad)"/>
+  <circle cx="54" cy="74" r="6" fill="#10b981"/>
+  <!-- Pedestal Barrier Post Right -->
+  <rect x="172" y="60" width="28" height="90" rx="8" fill="url(#gateGrad)"/>
+  <circle cx="186" cy="74" r="6" fill="#10b981"/>
+  <!-- Turnstile Barrier Arms (Closed/Ready) -->
+  <line x1="68" y1="95" x2="120" y2="108" stroke="#3b82f6" stroke-width="6" stroke-linecap="round"/>
+  <line x1="172" y1="95" x2="120" y2="108" stroke="#3b82f6" stroke-width="6" stroke-linecap="round"/>
+  <!-- Center Scanner Terminal Unit -->
+  <rect x="95" y="24" width="50" height="66" rx="10" fill="#1e293b" stroke="#3b82f6" stroke-width="2.5"/>
+  <!-- Scanner Glass Screen -->
+  <rect x="103" y="32" width="34" height="34" rx="6" fill="#0f172a"/>
+  <!-- QR / Code Target Box -->
+  <rect x="108" y="37" width="24" height="24" rx="3" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <!-- Laser / Scanner Beam -->
+  <line x1="105" y1="49" x2="135" y2="49" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="103,50 137,50 155,100 85,100" fill="url(#beamGrad)"/>
+  <!-- Keyhole / Code Symbol -->
+  <circle cx="120" cy="80" r="4" fill="#38bdf8"/>
+  <rect x="118" y="82" width="4" height="5" fill="#38bdf8"/>
+</svg>

@@ -1,0 +1,11 @@
+<RCC>
+ <qresource prefix="/hostelpass">
+  <file>styles.qss</file>
+  <file>shield.svg</file>
+  <file>student_portal.svg</file>
+  <file>warden_portal.svg</file>
+  <file>gate_terminal.svg</file>
+  <file>student_avatar.svg</file>
+  <file>warden_avatar.svg</file>
+ </qresource>
+</RCC>

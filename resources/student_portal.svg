@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="160" viewBox="0 0 200 160">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Soft Capsule -->
+  <rect x="10" y="10" width="180" height="140" rx="24" fill="url(#bgGrad)"/>
+  <circle cx="160" cy="35" r="18" fill="#bfdbfe" fill-opacity="0.5"/>
+  <circle cx="35" cy="125" r="12" fill="#bfdbfe" fill-opacity="0.5"/>
+  <!-- Pass Document Card -->
+  <rect x="55" y="38" width="90" height="100" rx="14" fill="url(#cardGrad)" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- Card Header Strip -->
+  <rect x="55" y="38" width="90" height="24" rx="14" fill="url(#accentGrad)"/>
+  <circle cx="70" cy="50" r="4" fill="#ffffff"/>
+  <rect x="80" y="47" width="40" height="6" rx="3" fill="#ffffff" fill-opacity="0.8"/>
+  <!-- Card Lines -->
+  <rect x="68" y="74" width="64" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="68" y="86" width="48" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="68" y="98" width="56" height="6" rx="3" fill="#cbd5e1"/>
+  <!-- Checkmark Badge on Card -->
+  <circle cx="100" cy="120" r="12" fill="#10b981"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M95 120 L98 123 L105 116"/>
+  <!-- Graduation Cap Floating -->
+  <g transform="translate(15, 18)">
+    <polygon points="50,22 18,36 50,50 82,36" fill="#1e293b"/>
+    <polygon points="34,44 34,58 50,66 66,58 66,44 50,52" fill="#0f172a"/>
+    <circle cx="50" cy="36" r="3" fill="#f59e0b"/>
+    <path d="M50 36 C50 48, 76 46, 76 56" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+    <circle cx="76" cy="58" r="3" fill="#f59e0b"/>
+  </g>
+</svg>
